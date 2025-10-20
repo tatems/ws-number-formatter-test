@@ -17,7 +17,7 @@ class NativeNumberFormatterModule : Module() {
     Name("NativeNumberFormatter")
 
     Function("formatDecimal") { value: String, locale: String?, options: Map<String, Any?>? ->
-      // Implementation
+      return@Function "TODO: Implement"
     }
 
     Function("formatCurrency") {
@@ -25,7 +25,7 @@ class NativeNumberFormatterModule : Module() {
             currencyCode: String,
             locale: String?,
             options: Map<String, Any?>? ->
-      // Implementation
+      return@Function "TODO: Implement"
     }
   }
 }

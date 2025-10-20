@@ -1,12 +1,9 @@
 import { NativeModule, requireNativeModule } from 'expo';
 
-import { NativeNumberFormatterModuleEvents } from './NativeNumberFormatter.types';
-
-declare class NativeNumberFormatterModule extends NativeModule<NativeNumberFormatterModuleEvents> {
-  PI: number;
-  hello(): string;
-  setValueAsync(value: string): Promise<void>;
+declare class NativeNumberFormatterModule extends NativeModule<{}> {
+  formatDecimal(value: string, locale?: string, options?: Record<string, any>): string;
+  formatCurrency(value: string, currencyCode: string, locale?: string, options?: Record<string, any>): string;
 }
 
 // This call loads the native module object from the JSI.
-export default requireNativeModule<NativeNumberFormatterModule>('NativeNumberFormatter');
+export const NativeNumberFormatter = requireNativeModule<NativeNumberFormatterModule>('NativeNumberFormatter');

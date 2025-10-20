@@ -2,6 +2,7 @@
   "expo": {
     "name": "ws-expo",
     "slug": "snack-5ceb2996-4a66-4ebb-b6b9-f8f4b1687365",
+    "scheme": "wsexpo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +14,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.snack5ceb29964a664ebbb6b9f8f4b1687365"
     },
     "android": {
       "adaptiveIcon": {

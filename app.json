@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.snack5ceb29964a664ebbb6b9f8f4b1687365"
     },
     "web": {
       "favicon": "./assets/favicon.png"
